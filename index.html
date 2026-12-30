@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="#home" class="logo"><img src="images/logo.png" alt="">Christmas</a>
+            <ul class="menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#celebrate">Celebrate</a></li>
+                <li><a href="#gifts">Gifts</a></li>
+                <li><a href="#new">New</a></li>
+            </ul>
+            <button class="theme-btn" type="button" aria-label="Dark / light mode">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container" id="home">
+            <img src="images/hero.png" alt="Santa va archa">
+            <div class="text">
+                <h1>Merry Christmas and <br>Happy New Year!</h1>
+                <p>Christmas and a new year is about to begin, all good wishes and successes.</p>
+                <a href="#gifts" class="btn">Get Started</a>
+            </div>
+        </section>
+
+        <section class="giving container" id="giving">
+            <h2>Start Giving This <br>Christmas</h2>
+            <div class="cards">
+                <div class="card">
+                    <img src="images/gift.png" alt="">
+                    <h3>Surprise gifts</h3>
+                    <p>They are the best <br>gifts there is.</p>
+                </div>
+                <div class="card">
+                    <img src="images/bells.png" alt="">
+                    <h3>Ornaments</h3>
+                    <p>Give a moment to <br>decorate</p>
+                </div>
+                <div class="card">
+                    <img src="images/love.png" alt="">
+                    <h3>Lots of love</h3>
+                    <p>Give away feelings <br>that last forever</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="celebrate container" id="celebrate">
+            <div class="text">
+                <h2>Celebrate With A <br>Lot Of Love</h2>
+                <p>In this holidays, celebrate with much love and peace, offering many blessings to our loved ones, friends and neighbors, wishing them a good Christmas message.</p>
+                <a href="#wishes" class="btn">Send Good Wishes</a>
+            </div>
+            <img src="images/fireplace.png" alt="Kamin va sovg'alar">
+        </section>
+
+        <section class="share container" id="gifts">
+            <h2>Share A Gift</h2>
+            <div class="products"></div>
+        </section>
+
+        <section class="new container" id="new">
+            <h2>New Gifts</h2>
+            <div class="new-list"></div>
+            <div class="dots"></div>
+        </section>
+
+        <section class="wishes container" id="wishes">
+            <div class="wishes-box">
+                <form>
+                    <h2>Send Good <br>Wishes!</h2>
+                    <input type="text" name="message" placeholder="Write your message" aria-label="Message" required>
+                    <button type="button">Send Message</button>
+                </form>
+                <img src="images/envelope.png" alt="Christmas konvert">
+            </div>
+        </section>
+    </main>
+
+    <footer class="container">
+        <div class="footer-top">
+            <div>
+                <a href="#home" class="logo"><img src="images/logo.png" alt="">Christmas</a>
+                <p>This Christmas give <br>a lot of love</p>
+                <img class="ball" src="images/ball-green.png" alt="">
+            </div>
+            <div>
+                <h3>Our Services</h3>
+                <ul><li><a href="#">Pricing</a></li><li><a href="#">Discounts</a></li><li><a href="#">Shipping mode</a></li></ul>
+            </div>
+            <div>
+                <h3>Support</h3>
+                <ul><li><a href="#">FAQs</a></li><li><a href="#">Support center</a></li><li><a href="#">Contact Us</a></li></ul>
+            </div>
+            <div class="available">
+                <h3>Available On</h3>
+                <div>
+                    <a href="#"><img src="images/google-play.png" alt="Google Play"></a>
+                    <a href="#"><img src="images/app-store.png" alt="App Store"></a>
+                </div>
+                <img class="ball ball-red" src="images/ball-red.png" alt="">
+            </div>
+        </div>
+        <p class="copy">&copy; Bedimcode. All rights reserved</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
